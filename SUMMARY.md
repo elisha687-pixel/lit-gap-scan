@@ -26,6 +26,7 @@ Sub-area A (validation infrastructure) found it directly: no tool systematically
 | Literature queries | 16 | 9 | 25 |
 | Papers catalogued | ~45 | ~25 | ~70 |
 | Commercial channels | 5 | 5 | 10 |
+| Hugging Face (models, datasets, Spaces) | — | — | 1 scan (both sub-areas) |
 | Companies/startups profiled | ~15 | ~15 | ~30 |
 | Candidate gaps tested | 5 | 5 | 10 |
 | Gaps surviving negative search | 3 | 1 | 4 (but converging to 1 architecture) |
@@ -40,8 +41,9 @@ Sub-area A (validation infrastructure) found it directly: no tool systematically
 | B | log/B-literature.md | 14 PMIDs resolved via PubMed; ~13 DOIs linked; 11 arXiv IDs from web search | Good |
 | B | log/B-repos.md | 50+ repos named by owner/name; GitHub URLs added for all key repos (re-verified 2026-12-23) | Good |
 | B | log/B-commercial.md | 12+ companies profiled; source URLs added for all funding entries (re-verified 2026-12-23). Aignostics dating corrected ($34M Series B Oct 2024, not 2026). ViewsML currency noted (CAD not USD). Zephyr AI/Guardant partnership claim removed (unconfirmed) | Good |
+| A+B | log/huggingface.md | HF model/dataset/Space URLs recorded inline. 6 foundation models, 3 cancer-specific models, 3 datasets, 2 Spaces catalogued (scanned 2026-12-23) | Good |
 
-Sub-area A identifiers were logged across two prior sessions. Sub-area B literature identifiers are sound. Sub-area B repos and commercial entries re-verified with source URLs on 2026-12-23.
+Sub-area A identifiers were logged across two prior sessions. Sub-area B literature identifiers are sound. Sub-area B repos and commercial entries re-verified with source URLs on 2026-12-23. Hugging Face Hub scanned 2026-12-23; no validation/QC model found, confirming the gap.
 
 ---
 
@@ -151,8 +153,9 @@ Ground-truth dataset (byproduct)
 ### Cross-area
 | File | Contents |
 |------|----------|
+| [log/huggingface.md](log/huggingface.md) | HF Hub scan: 6 foundation models, 3 cancer models, 3 datasets, 2 Spaces. No validation/QC model found |
 | [SUMMARY.md](SUMMARY.md) | This file |
 
 ---
 
-*36 retrieval queries across repos, 25 across literature, 10 across commercial channels. ~100 repos classified, ~70 papers catalogued, ~30 companies profiled, 10 candidate gaps tested with negative searches. All sub-area identifiers resolved by retrieval. Sub-area B repos and commercial entries re-verified with source URLs on 2026-12-23.*
+*36 retrieval queries across repos, 25 across literature, 10 across commercial channels, 1 Hugging Face Hub scan. ~100 repos classified, ~70 papers catalogued, ~30 companies profiled, 10 candidate gaps tested with negative searches. All sub-area identifiers resolved by retrieval. Sub-area B repos and commercial entries re-verified with source URLs on 2026-12-23. HF Hub scanned 2026-12-23.*
